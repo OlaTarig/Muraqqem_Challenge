@@ -1,4 +1,4 @@
-# Muraqam — Arabic Punctuation Restoration
+# Muraqqam — Arabic Punctuation Restoration
 
 Fine-tuning transformer models to restore Arabic punctuation marks (`. ، ؟ ! : ؛ -`)
 in unpunctuated text, for the Muraqam Kaggle competition. Scored by macro-F1 over
